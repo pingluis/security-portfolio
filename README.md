@@ -12,7 +12,7 @@ Contact: [luisfmartinez1@outlook.com] · [www.linkedin.com/in/luis-martinez-9b32
 |---|-------|-------|----------|
 | 1 | Operation Dead Deploy | Governance forensics, deployment audit trail |[Week 1 Report](Week_1_Report.odt)|
 | 2 | The Stolen Identity | App registration attack kill chain (Entra ID) | [Week 2 Report](WEEK_2.odt) |
-| 3 | Privilege Audit | RBAC and least privilege | [Week 3 Report](Week_3,odt) |
+| 3 | Privilege Audit | RBAC and least privilege | [Week 3 Report](Week_3.odt) |
 | 4 | Spin Up and Lock Down | Compute attack surface | coming, week 4 |
 | 5 | Network the Operative | Network segmentation | coming, week 5 |
 | 6 | Bucket Looting | Storage exposure hunting | coming, week 6 |
