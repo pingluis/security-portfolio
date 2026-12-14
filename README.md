@@ -14,7 +14,7 @@ Contact: [luisfmartinez1@outlook.com] · [www.linkedin.com/in/luis-martinez-9b32
 | 2 | The Stolen Identity | App registration attack kill chain (Entra ID) | [Week 2 Report](WEEK_2.odt) |
 | 3 | Privilege Audit | RBAC and least privilege | [Week 3 Report](Week_3.odt) |
 | 4 | Spin Up and Lock Down | Compute attack surface | [Week 4 Report](Week_4.odt) |
-| 5 | Network the Operative | Network segmentation | coming, week 5 |
+| 5 | Network the Operative | Network segmentation | [Week 5](Week_5.odt) |
 | 6 | Bucket Looting | Storage exposure hunting | coming, week 6 |
 | 7 | Find the Anomaly | Log analysis and KQL | coming, week 7 |
 | 8 | Hunt the Threat | SIEM operations (Sentinel) | coming, week 8 |
